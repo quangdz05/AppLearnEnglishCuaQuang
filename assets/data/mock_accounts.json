@@ -1,0 +1,17 @@
+[
+  {
+    "username": "user01",
+    "password": "123456",
+    "displayName": "Nguyen Van A"
+  },
+  {
+    "username": "user02",
+    "password": "qlearn123",
+    "displayName": "Tran Thi B"
+  },
+  {
+    "username": "user03",
+    "password": "abc12345",
+    "displayName": "Le Minh C"
+  }
+]
